@@ -1,0 +1,21 @@
+{
+  "_note": "SYNTHETIC sample of an ONDC retail on_search response (Beckn 1.2 / ONDC RET10 shape). Not fetched from the network. Replace with a real recorded on_search from the ONDC staging network if you have buyer-app access.",
+  "context": {"domain": "ONDC:RET10", "action": "on_search", "country": "IND", "city": "std:0522", "core_version": "1.2.0",
+              "bpp_id": "sample-seller-app.example", "timestamp": "2026-11-30T09:00:00.000Z"},
+  "message": {"catalog": {"bpp/providers": [
+    {"id": "sharma-kirana", "descriptor": {"name": "Sharma General Store"},
+     "locations": [{"id": "L1", "gps": "26.8467,80.9462", "address": {"locality": "Gomti Nagar", "city": "Lucknow"}}],
+     "items": [
+       {"id": "i1", "descriptor": {"name": "Aashirvaad Whole Wheat Atta 5 kg"}, "price": {"currency": "INR", "value": "218"},
+        "quantity": {"unitized": {"measure": {"unit": "kilogram", "value": "5"}}, "available": {"count": "12"}}, "@ondc/org/time_to_ship": "PT40M"},
+       {"id": "i2", "descriptor": {"name": "Fortune Sunflower Oil 1 L"}, "price": {"currency": "INR", "value": "152"},
+        "quantity": {"unitized": {"measure": {"unit": "litre", "value": "1"}}, "available": {"count": "30"}}, "@ondc/org/time_to_ship": "PT40M"},
+       {"id": "i3", "descriptor": {"name": "Sampann Toor Dal 1 kg"}, "price": {"currency": "INR", "value": "181"},
+        "quantity": {"unitized": {"measure": {"unit": "kilogram", "value": "1"}}, "available": {"count": "8"}}, "@ondc/org/time_to_ship": "PT40M"},
+       {"id": "i4", "descriptor": {"name": "Daawat Rozana Basmati Rice 5 kg"}, "price": {"currency": "INR", "value": "545"},
+        "quantity": {"unitized": {"measure": {"unit": "kilogram", "value": "5"}}, "available": {"count": "0"}}, "@ondc/org/time_to_ship": "PT40M"},
+       {"id": "i5", "descriptor": {"name": "Madhur Sugar 1 kg"}, "price": {"currency": "INR", "value": "50"},
+        "quantity": {"unitized": {"measure": {"unit": "kilogram", "value": "1"}}, "available": {"count": "40"}}, "@ondc/org/time_to_ship": "PT40M"}
+     ]}
+  ]}}
+}
