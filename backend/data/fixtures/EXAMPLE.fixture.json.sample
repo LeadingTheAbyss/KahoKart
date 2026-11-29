@@ -1,0 +1,21 @@
+{
+  "provider": "blinkit",
+  "terms_acknowledged": false,
+  "observed_at": "2026-11-29T18:30:00+05:30",
+  "location_note": "REPLACE: the delivery location your browser showed, e.g. 'Lucknow 226010'",
+  "items": [
+    {
+      "name": "REPLACE: product name exactly as displayed",
+      "pack_size": "REPLACE: e.g. 5 kg",
+      "price": 0,
+      "in_stock": true,
+      "eta_text": "REPLACE: delivery estimate as displayed, e.g. 9 mins (or remove)",
+      "rating": 4.4,
+      "review_count": 1200,
+      "review": "optional: short paraphrase of what reviews say, max 140 chars",
+      "image_file": "REPLACE-optional-file-in-images-folder.png",
+      "sku": "optional: aashirvaad-atta-5kg | local-chakki-atta-5kg | fortune-sunflower-oil-1l | daawat-rice-5kg | sona-rice-5kg | sampann-dal-1kg | local-dal-1kg | madhur-sugar-1kg",
+      "note": "optional free text"
+    }
+  ]
+}
