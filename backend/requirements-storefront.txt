@@ -1,0 +1,2 @@
+# Optional: only for the permitted live reader (STOREFRONT_LIVE=1). Then run: python -m playwright install chromium
+playwright>=1.45
