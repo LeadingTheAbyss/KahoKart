@@ -1,0 +1,37 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.tts-venv/
+.pytest_cache/
+*.db
+
+# node / next
+node_modules/
+.next/
+*.tsbuildinfo
+next-env.d.ts
+
+# os / editor / tooling
+.DS_Store
+.idea/
+.vscode/
+.claude/settings.local.json
+
+# local storefront snapshots (third-party content)
+backend/data/storefront_snapshots/*/*
+!backend/data/storefront_snapshots/*/.gitkeep
+
+# person-observed fixtures, images and screenshots (third-party content, local only)
+backend/data/fixtures/*.json
+backend/data/fixtures/images/*
+backend/data/fixtures/screenshots/
+!backend/data/fixtures/images/.gitkeep
+
+# local TTS voice model + audio cache
+backend/data/voices/
