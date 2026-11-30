@@ -14,7 +14,7 @@ from dataclasses import dataclass
 from typing import Optional
 
 MAX_ACCURACY_M = 300.0
-UA = "BoloMangao-prototype/0.1 (local demo)"
+UA = "KahoKart-prototype/0.1 (local demo)"
 
 
 @dataclass

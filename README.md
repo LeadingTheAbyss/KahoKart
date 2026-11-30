@@ -1,4 +1,4 @@
-# BoloMangao
+# KahoKart
 
 Voice-first grocery ordering demo for elders in India (theme: Everyday access for all). Speak with **Wispr Flow** (primary) or the browser mic (backup, Chrome or Edge). The elder talks; the agent searches, compares and builds the cart; the elder taps **Place Order** themselves. The agent never pays. Product data is mock, ONDC sample or locally recorded Zepto fixtures (`backend/data/fixtures`); checkout never takes real payment.
 
@@ -17,7 +17,8 @@ cp .env.example .env        # optional: add GROQ_API_KEY
 docker compose up --build
 ```
 
-Open http://localhost:3000, pick your language(s), tap **Start**. No keys are needed to start; without a Groq key the
+Open http://localhost:3000 for the landing page, log in or sign up (mobile number, or Google if configured), then tap
+**Order now**, pick your language(s) and tap **Start**. No keys are needed to start; without a Groq key the
 built-in rules parser handles the flow. The Hindi voice (Piper) is downloaded during the build.
 
 ### Option B: Local (no Docker)
@@ -44,7 +45,7 @@ cd ..
 ./run.sh
 ```
 
-Open http://localhost:3000. Without step 3 the browser's own voice is used.
+Open http://localhost:3000 (landing page; ordering is at `/order` and needs an account). Without step 3 the browser's own voice is used.
 
 Tests: `make test`. Lint and type-check: `make lint`.
 
@@ -57,9 +58,17 @@ Local runs read `backend/.env`; Docker reads `./.env`. The real `.env` is gitign
 | `GROQ_API_KEY` | LLM fallback parser and pronunciation helper (optional; empty = rules only) |
 | `GROQ_MODEL` | Groq model id, default `openai/gpt-oss-20b` |
 | `GEO_PROVIDER` | `nominatim` (OpenStreetMap reverse geocoding), `mock` or `off` |
+| `GOOGLE_CLIENT_ID` | Optional OAuth 2.0 Web client ID for "Sign in with Google" (empty = button hidden). Add `http://localhost:3000` and `http://localhost` to its Authorized JavaScript origins in Google Cloud Console |
 | `NEXT_PUBLIC_API` | Backend URL as seen by the browser, default `http://localhost:8000` |
 | `PIPER_PYTHON`, `PIPER_VOICE` | Optional overrides for the local voice |
 | `WISPR_API_KEY` | Not used (Wispr works via desktop dictation, below) |
+
+## Accounts and orders
+
+- **Login is required to order.** Sign up with a name, Indian mobile number and password, or with Google. Passwords are stored only as salted PBKDF2-SHA256 hashes; sessions are random bearer tokens that expire after 30 days.
+- A logged-in person's cart, language and order history follow their account, not the browser.
+- **Previous orders** (clock button, or on the start and checkout screens) lists the last 20 orders; **Order again** refills the cart with the same items and goes straight to checkout.
+- Pressing the logo on the order screen goes home and **cancels the order in progress** (empties the cart, stops the voice).
 
 ## Using Wispr Flow
 
@@ -71,7 +80,7 @@ Try: "mujhe 5 kilo atta chahiye" or "hamka ek litre tel chahi" -> address -> cho
 
 A provider layer sits under the voice flow: each platform offers price, ETA, stock, rating and review per item.
 Say "Zepto se atta chahiye", "atta compare karo" or "dono" (or use the platform chips). Orders are grouped per
-platform with a handoff to that platform's own app/site; the elder pays there. Offers are **mock data** because
+platform on the checkout screen. Offers are **mock data** because
 neither platform has a public API. Findings and how to add a live adapter: [docs/INTEGRATIONS.md](docs/INTEGRATIONS.md).
 
 ### Real storefront data (what is and is not possible)
@@ -90,15 +99,15 @@ mock. Workflow, schema and what is/isn't verified: [docs/FIXTURES.md](docs/FIXTU
 
 ## Layout
 
-- `backend/` FastAPI + SQLite. `app/machine.py` state machine, `app/nlu.py` rules + Groq JSON parser, `app/templates.py` fixed reply templates, `app/adapter.py` `CommerceAdapter` (no tool can pay), `app/providers/` Blinkit/Zepto layer.
-- `frontend/` Next.js + Tailwind. Spoken replies are Devanagari; subtitles follow the chosen language.
+- `backend/` FastAPI + SQLite. `app/auth.py` accounts (phone + password, Google), `app/orders.py` order history and reorder, `app/machine.py` state machine, `app/nlu.py` rules + Groq JSON parser, `app/templates.py` fixed reply templates, `app/adapter.py` `CommerceAdapter` (no tool can pay), `app/providers/` Blinkit/Zepto layer.
+- `frontend/` Next.js + Tailwind. `app/page.tsx` landing page, `app/order/page.tsx` ordering screen, `components/landing/` login dialog and hero demo. Spoken replies are Devanagari; subtitles follow the chosen language.
 - `deck/BoloMangao-pitch-deck.pdf` pitch deck.
 
-Nothing stores audio, transcripts or subtitles; SQLite keeps only products, carts, language and a consented address.
+Nothing stores audio, transcripts or subtitles; SQLite keeps only products, accounts (name, phone or Google email, password hash), carts, past orders, language and a consented address.
 
 ## Design system (open source)
 
-Radix Colors (contrast-guaranteed palette), GOV.UK-style focus and large targets, Open Props shadows/easings, Fontsource self-hosted fonts (Fraunces, Inter, Noto Sans Devanagari), Phosphor icons, Sonner toasts. Tactile "key" buttons, step progress, 22px+ text.
+Radix Colors (contrast-guaranteed palette), GOV.UK-style focus and large targets, Open Props shadows/easings, Fontsource self-hosted fonts (Inter, Noto Sans Devanagari), Phosphor icons, Sonner toasts. Tactile "key" buttons, step progress, 22px+ text on the ordering screen (the landing page reads at a normal web size).
 
 ## Voice (text to speech)
 

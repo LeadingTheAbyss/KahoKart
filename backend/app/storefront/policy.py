@@ -15,7 +15,7 @@ from urllib.parse import urlparse
 
 from .. import db
 
-UA = "BoloMangaoResearch/0.1 (local academic prototype; honours robots.txt)"
+UA = "KahoKartResearch/0.1 (local academic prototype; honours robots.txt)"
 MIN_INTERVAL_S = float(__import__("os").environ.get("STOREFRONT_MIN_INTERVAL", "8"))
 BLOCK_BACKOFF_S = 24 * 3600
 _CHALLENGE = re.compile(
@@ -34,6 +34,39 @@ class RobotsDisallowed(Exception):
 
 def _host(url: str) -> str:
     return urlparse(url).netloc.lower()
+
+
+def _rule_matches(rule: str, path: str) -> bool:
+    """robots.txt path pattern: prefix match, with '*' wildcards and a '$' end anchor (RFC 9309)."""
+    pattern = "".join(".*" if ch == "*" else re.escape(ch) for ch in rule.rstrip("$"))
+    return re.match(pattern + ("$" if rule.endswith("$") else ""), path) is not None
+
+
+def can_fetch(rp: urllib.robotparser.RobotFileParser | None, url: str) -> bool:
+    """RFC 9309 decision: the most specific (longest) matching rule wins and Allow wins a tie.
+
+    Python's RobotFileParser.can_fetch uses the first matching rule instead, so "Allow: /" listed before
+    "Disallow: /search" would wrongly allow /search.
+    """
+    if rp is None or rp.disallow_all:
+        return False
+    if rp.allow_all:
+        return True
+    entry = next((e for e in rp.entries if e.applies_to(UA)), rp.default_entry)
+    if entry is None:
+        return True
+    parsed = urlparse(url)
+    path = urllib.parse.unquote(parsed.path or "/") + (f"?{urllib.parse.unquote(parsed.query)}" if parsed.query else "")
+    best: tuple[int, bool] | None = None
+    for line in entry.rulelines:
+        rule = urllib.parse.unquote(line.path)  # the stdlib stores rules URL-encoded ("*" -> "%2A", "$" -> "%24")
+        if rule == "":  # an empty Disallow allows everything; an empty rule matches nothing
+            continue
+        if _rule_matches(rule, path):
+            rank = (len(rule), line.allowance)
+            if best is None or rank > best:
+                best = rank
+    return True if best is None else best[1]
 
 
 def _ensure_tables():
@@ -79,7 +112,7 @@ class Policy:
     def robots_status(self, url: str) -> dict:
         host = _host(url)
         _, rp, note = self._load_robots(host)
-        return {"host": host, "note": note, "allowed": bool(rp and rp.can_fetch(UA, url))}
+        return {"host": host, "note": note, "allowed": can_fetch(rp, url)}
 
     def assert_allowed(self, url: str):
         self.assert_not_blocked(url)

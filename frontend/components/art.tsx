@@ -52,10 +52,10 @@ export function Wave({ active, className = "text-grass-11" }: { active: boolean;
 export function Mark({ className = "h-11 w-11" }: { className?: string }) {
   return (
     <span
-      className={`grid place-items-center rounded-xl border-2 border-sand-12 bg-orange-9 font-display text-2xl font-bold text-sand-12 shadow-[0_3px_0_0_var(--sand-12)] ${className}`}
+      className={`grid place-items-center rounded-2xl bg-grass-10 font-display text-2xl font-bold text-white shadow-[0_6px_16px_-6px_var(--grass-10)] ${className}`}
       aria-hidden
     >
-      बो
+      क
     </span>
   );
 }

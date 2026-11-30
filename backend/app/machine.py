@@ -219,8 +219,57 @@ def out(s: Sess, reply: Optional[Reply]) -> dict:
 # ---------- order flow ----------
 
 
+# states waiting for a plain yes / no answer
+CONFIRM_STATES = {
+    "confirm_add",
+    "confirm_change",
+    "confirm_remove",
+    "confirm_order",
+    "ask_pack",
+    "ask_save",
+    "confirm_addr",
+}
+# "add kar do", "kardu", "daal do": agreeing to the question just asked
+AGREE_WORDS = {
+    "add",
+    "kar",
+    "karo",
+    "kardo",
+    "kardu",
+    "kardijiye",
+    "kardijie",
+    "daal",
+    "daalo",
+    "daaldo",
+    "jod",
+    "jodo",
+    "lelo",
+    "le",
+    "lo",
+    "do",
+}
+REFUSE_WORDS = {"mat", "matt", "nahi", "nahin", "nai", "no", "naa", "nahee", "naahi"}
+
+
+def confirm_polarity(parse: Parse) -> Optional[str]:
+    """Yes / no for a confirmation question, reading "add kar do" as yes and "mat karo" as no."""
+    toks = set(parse.tokens)
+    if toks & REFUSE_WORDS:
+        return "no"
+    if parse.polarity:
+        return parse.polarity
+    if parse.intent in ("order", "add") or toks & AGREE_WORDS:
+        return "yes"
+    return None
+
+
 def unclear(s: Sess, noise: bool = True) -> Reply:
     s.misses += 1
+    if s.state in CONFIRM_STATES:
+        # a yes/no question: never jump to "choose from below"; repeat it and show big Yes / No buttons
+        if s.misses >= 2:
+            s.show_yesno = True
+        return join(R(s, "need_answer"), s.last_prompt) if s.last_prompt else R(s, "need_answer")
     if s.misses >= 2:
         s.show_tiles = True
         s.misses = 0
@@ -642,6 +691,15 @@ async def handle(
         return out(s, handle_address_text(s, text))
 
     parse = rules_parse(text, cart_categories(s))
+    # a clear yes / no to a confirmation ("add kar do", "mat karo") needs no LLM
+    if (
+        s.state in CONFIRM_STATES
+        and parse.intent == "unknown"
+        and not parse.category
+        and parse.quantity is None
+        and confirm_polarity(parse)
+    ):
+        return out(s, dispatch(s, parse))
     needs_llm = (
         FORCE_LLM
         or (
@@ -715,6 +773,8 @@ def dispatch(s: Sess, parse: Parse) -> Optional[Reply]:
 def _dispatch(s: Sess, parse: Parse) -> Optional[Reply]:
     st = s.state
     pol = parse.polarity if parse.intent not in ("order", "add") else None
+    if st in CONFIRM_STATES and not parse.category and parse.quantity is None and parse.intent != "question":
+        pol = confirm_polarity(parse)
 
     # questions are answerable anywhere, then the pending question is repeated
     if parse.intent == "question":

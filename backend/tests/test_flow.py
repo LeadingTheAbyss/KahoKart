@@ -335,3 +335,73 @@ def test_best_criteria_picks_highest_rated_in_long_list():
 
     assert rules_parse("सबसे अच्छा कौन सा है").criteria == "best"
     assert rules_parse("which one is best").criteria == "best"
+
+
+def test_order_history_and_reorder():
+    from fastapi.testclient import TestClient
+
+    from app.main import app
+
+    fresh()
+    machine.get_sess("d").address = "x"
+    say(event="start")
+    say("5 kilo atta chahiye")
+    say("pehla")
+    say("haan")
+    say("nahi")
+    say("haan")
+    c = TestClient(app)
+    first = c.post("/api/checkout", json={"device_id": "d"}).json()
+    hist = c.get("/api/orders", params={"device_id": "d"}).json()["orders"]
+    assert len(hist) == 1 and hist[0]["id"] == first["orderId"] and hist[0]["total"] == first["summary"]["total"]
+    assert hist[0]["groups"][0]["lines"]
+
+    again = c.post(f"/api/orders/{first['orderId']}/reorder", json={"device_id": "d"})
+    assert again.status_code == 200
+    assert again.json()["summary"]["total"] == first["summary"]["total"]
+    assert len(c.get("/api/orders", params={"device_id": "d"}).json()["orders"]) == 2
+    # someone else's order cannot be reordered
+    assert c.post(f"/api/orders/{first['orderId']}/reorder", json={"device_id": "other"}).status_code == 404
+
+
+def test_add_confirmation_never_loops():
+    """'Add kar doon?' answered with 'add kar do' / 'add kardu' must add, not loop on 'choose from below'."""
+    for answer in ["add kar do", "add kardu", "kar do", "daal do"]:
+        fresh()
+        machine.get_sess("d").address = "x"
+        say(event="start")
+        say("5 kilo atta chahiye")
+        assert "Add kar doon?" in reply(say("pehla"))
+        assert "Add ho gaya" in reply(say(answer)), answer
+    fresh()
+    machine.get_sess("d").address = "x"
+    say(event="start")
+    say("5 kilo atta chahiye")
+    say("pehla")
+    assert "chhod diya" in reply(say("add mat karo"))
+    # gibberish at a yes/no question repeats the question with Yes/No buttons, never the item tiles
+    say(event="start")
+    say("5 kilo atta chahiye")
+    say("pehla")
+    say("xyz qwe")
+    r = say("xyz qwe")
+    assert "Add kar doon?" in reply(r) and r["ui"]["showYesNo"] and not r["ui"]["tiles"]
+
+
+def test_cancel_empties_cart_and_resets():
+    from fastapi.testclient import TestClient
+
+    from app.main import app
+
+    fresh()
+    machine.get_sess("d").address = "x"
+    say(event="start")
+    say("5 kilo atta chahiye")
+    say("pehla")
+    say("haan")
+    c = TestClient(app)
+    r = c.post("/api/cancel", json={"device_id": "d"})
+    assert r.status_code == 200 and r.json() == {"cancelled": True}
+    assert c.post("/api/checkout", json={"device_id": "d"}).status_code == 409  # nothing left to order
+    assert machine.get_sess("d").state == "open"
+    assert c.post("/api/cancel", json={"device_id": "d"}).json() == {"cancelled": False}

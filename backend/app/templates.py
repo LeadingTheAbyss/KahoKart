@@ -142,9 +142,6 @@ TEMPLATES: dict[str, L] = {
         "ठीक है! नीचे 'ऑर्डर प्लेस करें' बटन दबाइए।",
         "Great! Please press the 'Place Order' button below.",
     ),
-    "demo_checkout": T(
-        "Order ho gaya, koi paisa nahi kata.", "ऑर्डर हो गया, कोई पैसा नहीं कटा।", "Order placed, no money was charged."
-    ),
     "empty_cart": T(
         "Cart khaali hai. Kya mangwana hai?",
         "कार्ट खाली है। क्या मंगवाना है?",

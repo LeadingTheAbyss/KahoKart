@@ -60,10 +60,24 @@ export const setLanguages = (device_id: string, languages: Lang[]) =>
 export const turn = (device_id: string, body: TurnBody) =>
   j<TurnResult>("/api/turn", { method: "POST", body: JSON.stringify({ device_id, ...body }) });
 
+export type CheckoutResult = { orderId: number; summary: Ui["cart"]; groups: OrderGroup[]; address: string | null; reply: Reply; ui: Ui };
+
 export const checkout = (device_id: string) =>
-  j<{ summary: Ui["cart"]; groups: OrderGroup[]; address: string | null; reply: Reply; ui: Ui }>("/api/checkout", {
+  j<CheckoutResult>("/api/checkout", {
     method: "POST",
     body: JSON.stringify({ device_id }),
   });
+
+/** Abandon the order in progress: empties the cart and resets the conversation. */
+export const cancelOrder = (device_id: string) =>
+  j<{ cancelled: boolean }>("/api/cancel", { method: "POST", body: JSON.stringify({ device_id }) });
+
+export type PastOrder = { id: number; createdAt: number; total: number; groups: OrderGroup[] };
+
+export const getOrders = (device_id: string) =>
+  j<{ orders: PastOrder[] }>(`/api/orders?device_id=${encodeURIComponent(device_id)}`);
+
+export const reorder = (device_id: string, order_id: number) =>
+  j<CheckoutResult>(`/api/orders/${order_id}/reorder`, { method: "POST", body: JSON.stringify({ device_id }) });
 
 export const getHealth = () => j<{ ok: boolean; llm: boolean }>("/api/health");

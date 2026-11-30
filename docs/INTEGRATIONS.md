@@ -1,6 +1,6 @@
 # Quick-commerce integration layer (Blinkit, Zepto)
 
-BoloMangao is a voice-first agent. Quick-commerce platforms are one *module* in it: a provider layer under the
+KahoKart is a voice-first agent. Quick-commerce platforms are one *module* in it: a provider layer under the
 `CommerceAdapter` tools. The voice flow, state machine and UI never talk to a platform directly.
 
 ## What exists today

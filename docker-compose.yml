@@ -8,6 +8,8 @@ services:
       GROQ_API_KEY: ${GROQ_API_KEY:-}
       GROQ_MODEL: ${GROQ_MODEL:-openai/gpt-oss-20b}
       GEO_PROVIDER: ${GEO_PROVIDER:-nominatim}
+      # Optional. Without it the "Sign in with Google" button is hidden; phone login still works.
+      GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:-}
     volumes:
       - bolo-data:/data
   frontend:

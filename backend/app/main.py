@@ -8,13 +8,13 @@ _here = os.path.dirname(os.path.dirname(__file__))
 load_dotenv(os.path.join(_here, ".env"))
 load_dotenv(os.path.join(os.path.dirname(_here), ".env"))
 
-from fastapi import FastAPI, HTTPException  # noqa: E402
+from fastapi import FastAPI, Header, HTTPException  # noqa: E402
 from fastapi.middleware.cors import CORSMiddleware  # noqa: E402
 from fastapi.responses import FileResponse  # noqa: E402
 from fastapi.staticfiles import StaticFiles  # noqa: E402
 from pydantic import BaseModel  # noqa: E402
 
-from . import db, machine, providers  # noqa: E402
+from . import auth, db, machine, orders, providers  # noqa: E402
 from .adapter import adapter  # noqa: E402
 from .storefront import cache as sf_cache  # noqa: E402
 from .storefront import fixtures as sf_fixtures
@@ -23,7 +23,7 @@ from .storefront import reader as sf_reader
 from .storefront.findings import FINDINGS  # noqa: E402
 from .templates import forms_for  # noqa: E402
 
-app = FastAPI(title="BoloMangao")
+app = FastAPI(title="KahoKart")
 app.add_middleware(
     CORSMiddleware,
     allow_origin_regex=r"https?://(localhost|127\.0\.0\.1|\[::1\])(:\d+)?",
@@ -57,6 +57,68 @@ class DeviceIn(BaseModel):
 @app.get("/api/health")
 def health():
     return {"ok": True, "llm": bool(os.environ.get("GROQ_API_KEY"))}
+
+
+class SignupIn(BaseModel):
+    name: str
+    phone: str
+    password: str
+
+
+class LoginIn(BaseModel):
+    phone: str
+    password: str
+
+
+class GoogleIn(BaseModel):
+    credential: str
+
+
+def _bearer(authorization: Optional[str]) -> Optional[str]:
+    if authorization and authorization.lower().startswith("bearer "):
+        return authorization[7:].strip()
+    return None
+
+
+def _auth_call(fn, *args):
+    try:
+        return fn(*args)
+    except auth.AuthError as e:
+        raise HTTPException(e.status, e.message) from None
+
+
+@app.post("/api/auth/signup")
+def auth_signup(body: SignupIn):
+    return _auth_call(auth.signup, body.name, body.phone, body.password)
+
+
+@app.post("/api/auth/login")
+def auth_login(body: LoginIn):
+    return _auth_call(auth.login, body.phone, body.password)
+
+
+@app.get("/api/auth/config")
+def auth_config():
+    return {"googleClientId": auth.google_client_id()}
+
+
+@app.post("/api/auth/google")
+def auth_google(body: GoogleIn):
+    return _auth_call(auth.google_login, body.credential)
+
+
+@app.get("/api/auth/me")
+def auth_me(authorization: Optional[str] = Header(None)):
+    user = auth.user_for(_bearer(authorization))
+    if not user:
+        raise HTTPException(401, "not logged in")
+    return {"user": user}
+
+
+@app.post("/api/auth/logout")
+def auth_logout(authorization: Optional[str] = Header(None)):
+    auth.logout(_bearer(authorization))
+    return {"ok": True}
 
 
 @app.get("/api/providers")
@@ -183,6 +245,16 @@ async def turn(body: TurnIn):
     )
 
 
+@app.post("/api/cancel")
+def cancel_order(body: DeviceIn):
+    """Abandon the order in progress (leaving for the home page): empty the cart and reset the conversation."""
+    had_items = bool(adapter.get_cart(body.device_id))
+    adapter.clear_cart(body.device_id)
+    s = machine.get_sess(body.device_id)
+    s.state, s.draft, s.options, s.misses, s.nahi_count, s.show_tiles = "open", {}, [], 0, 0, False
+    return {"cancelled": had_items}
+
+
 @app.post("/api/checkout")
 def checkout(body: DeviceIn):
     """Nothing is paid, no UPI PIN or payment details are ever requested or stored."""
@@ -208,13 +280,37 @@ def checkout(body: DeviceIn):
                     "handoffUrl": prov.handoff_url,
                 }
             )
-    msg = machine.R(s, "demo_checkout")
+    items = [{"product_id": p.id, "packs": n, "provider": p.store_id} for p, n in cart]
+    order_id = orders.save(body.device_id, items, groups, summary["total"])
     adapter.clear_cart(body.device_id)
     s.state, s.draft, s.ordered = "done", {}, True
     return {
+        "orderId": order_id,
         "summary": summary,
         "groups": groups,
         "address": s.address,
-        "reply": {"display": msg.display, "speech": msg.speech},
+        "reply": None,  # the checkout screen speaks for itself: no spoken or shown confirmation line
         "ui": machine.build_ui(s),
     }
+
+
+@app.get("/api/orders")
+def order_history(device_id: str):
+    return {"orders": orders.history(device_id)}
+
+
+@app.post("/api/orders/{order_id}/reorder")
+def reorder(order_id: int, body: DeviceIn):
+    """Put a past order's items back in the cart and place it again, like pressing Place Order."""
+    items = orders.items_of(body.device_id, order_id)
+    if items is None:
+        raise HTTPException(404, "order not found")
+    adapter.clear_cart(body.device_id)
+    for it in items:
+        try:
+            adapter.add_to_cart(body.device_id, it["product_id"], it["packs"], it.get("provider"))
+        except Exception:  # noqa: BLE001 - a product that is no longer sold is skipped
+            continue
+    if not adapter.get_cart(body.device_id):
+        raise HTTPException(409, "none of these items are available any more")
+    return checkout(body)

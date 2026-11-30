@@ -1,4 +1,4 @@
-# BoloMangao frontend
+# KahoKart frontend
 
 Next.js 14 (App Router) + Tailwind. One screen: language pick, voice conversation, options grid, cart, receipt.
 

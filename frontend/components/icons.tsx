@@ -1,7 +1,9 @@
 "use client";
 import {
   ArrowRight,
+  ArrowCounterClockwise,
   CaretDown,
+  ClockCounterClockwise,
   Check,
   Lightning,
   Microphone,
@@ -25,6 +27,8 @@ const MAP = {
   cart: ShoppingBag,
   send: PaperPlaneRight,
   stop: Stop,
+  history: ClockCounterClockwise,
+  again: ArrowCounterClockwise,
 };
 
 export type IconName = keyof typeof MAP;

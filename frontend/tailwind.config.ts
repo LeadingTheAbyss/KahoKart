@@ -17,12 +17,12 @@ const config: Config = {
         yellow: scale("yellow"),
       },
       fontFamily: {
-        display: ['"Fraunces Variable"', '"Noto Sans Devanagari"', "Georgia", "serif"],
+        display: ['"Inter Variable"', '"Noto Sans Devanagari"', "system-ui", "sans-serif"],
         body: ['"Inter Variable"', '"Noto Sans Devanagari"', "system-ui", "sans-serif"],
       },
       boxShadow: {
-        soft: "var(--shadow-3)",
-        lift: "var(--shadow-4)",
+        card: "0 1px 2px rgba(28, 25, 20, 0.04), 0 4px 12px -2px rgba(28, 25, 20, 0.06)",
+        bar: "0 -8px 24px -12px rgba(28, 25, 20, 0.12)",
       },
       transitionTimingFunction: {
         out3: "var(--ease-out-3)",
