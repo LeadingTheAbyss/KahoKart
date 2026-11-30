@@ -1,0 +1,23 @@
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "8000:8000"
+    environment:
+      # Optional. Without a key the app still starts and uses its built-in rules parser.
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+      GROQ_MODEL: ${GROQ_MODEL:-openai/gpt-oss-20b}
+      GEO_PROVIDER: ${GEO_PROVIDER:-nominatim}
+    volumes:
+      - bolo-data:/data
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        NEXT_PUBLIC_API: ${NEXT_PUBLIC_API:-http://localhost:8000}
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+volumes:
+  bolo-data:
