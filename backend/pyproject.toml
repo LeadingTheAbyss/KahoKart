@@ -1,0 +1,16 @@
+[project]
+name = "bolomangao-backend"
+version = "0.1.0"
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+extend-exclude = [".venv", ".tts-venv"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "C4"]
+ignore = ["E501", "E702", "E402", "B008", "SIM108", "UP007", "UP045"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

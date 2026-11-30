@@ -21,7 +21,7 @@ next-env.d.ts
 .DS_Store
 .idea/
 .vscode/
-.claude/settings.local.json
+.claude/
 
 # local storefront snapshots (third-party content)
 backend/data/storefront_snapshots/*/*
