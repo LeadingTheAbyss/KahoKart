@@ -57,6 +57,7 @@ Local runs read `backend/.env`; Docker reads `./.env`. The real `.env` is gitign
 |---|---|
 | `GROQ_API_KEY` | LLM fallback parser and pronunciation helper (optional; empty = rules only) |
 | `GROQ_MODEL` | Groq model id, default `openai/gpt-oss-20b` |
+| `GOOGLE_CLIENT_ID` | Google sign-in (optional, Web client ID; the frontend reads it from the backend) |
 | `GEO_PROVIDER` | `nominatim` (OpenStreetMap reverse geocoding), `mock` or `off` |
 | `GOOGLE_CLIENT_ID` | Optional OAuth 2.0 Web client ID for "Sign in with Google" (empty = button hidden). Add `http://localhost:3000` and `http://localhost` to its Authorized JavaScript origins in Google Cloud Console |
 | `NEXT_PUBLIC_API` | Backend URL as seen by the browser, default `http://localhost:8000` |
