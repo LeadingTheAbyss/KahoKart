@@ -1,0 +1,304 @@
+{
+  "provider": "zepto",
+  "terms_acknowledged": true,
+  "observed_at": "2026-11-30T00:00:00+05:30",
+  "location_note": "zepto.com search results in the user's own browser (search: oats); page order, relevant items only",
+  "items": [
+    {
+      "name": "Saffola Masala Oats Classic Masala",
+      "brand": "Saffola",
+      "pack_size": "38 g",
+      "price": 19,
+      "in_stock": true,
+      "category": "oats",
+      "rating": 4.7,
+      "review_count": 52500,
+      "image_file": "zepto-oats-01.jpg"
+    },
+    {
+      "name": "True Elements Rolled Oats",
+      "brand": "True",
+      "pack_size": "500 g",
+      "price": 137,
+      "in_stock": true,
+      "category": "oats",
+      "rating": 4.7,
+      "review_count": 3700,
+      "image_file": "zepto-oats-02.jpg"
+    },
+    {
+      "name": "Quaker Rolled Instant Oats",
+      "brand": "Quaker",
+      "pack_size": "400 g",
+      "price": 85,
+      "in_stock": true,
+      "category": "oats",
+      "rating": 4.8,
+      "review_count": 61300,
+      "image_file": "zepto-oats-03.jpg"
+    },
+    {
+      "name": "Quaker Multigrain Rolled Oats",
+      "brand": "Quaker",
+      "pack_size": "600 g",
+      "price": 157,
+      "in_stock": true,
+      "category": "oats",
+      "rating": 4.8,
+      "review_count": 7800,
+      "eta_text": "5 mins",
+      "image_file": "zepto-oats-04.jpg"
+    },
+    {
+      "name": "Quaker Rolled Instant Oats",
+      "brand": "Quaker",
+      "pack_size": "1 kg",
+      "price": 179,
+      "in_stock": true,
+      "category": "oats",
+      "rating": 4.7,
+      "review_count": 54700,
+      "image_file": "zepto-oats-05.jpg"
+    },
+    {
+      "name": "Pintola High Protein Oats Dark Chocolate",
+      "brand": "Pintola",
+      "pack_size": "1 kg",
+      "price": 498,
+      "in_stock": true,
+      "category": "oats",
+      "rating": 4.7,
+      "review_count": 16700,
+      "eta_text": "5 mins",
+      "image_file": "zepto-oats-06.jpg"
+    },
+    {
+      "name": "Disano Rolled Oats Pure Whole Grain",
+      "brand": "Disano",
+      "pack_size": "1 kg",
+      "price": 166,
+      "in_stock": true,
+      "category": "oats",
+      "rating": 4.5,
+      "review_count": 5900,
+      "image_file": "zepto-oats-07.jpg"
+    },
+    {
+      "name": "Saffola Masala Oats Veggie Twist",
+      "brand": "Saffola",
+      "pack_size": "38 g",
+      "price": 20,
+      "in_stock": true,
+      "category": "oats",
+      "rating": 4.7,
+      "review_count": 23300,
+      "image_file": "zepto-oats-08.jpg"
+    },
+    {
+      "name": "Pintola High Protein Oats Dark Chocolate",
+      "brand": "Pintola",
+      "pack_size": "400 g",
+      "price": 271,
+      "in_stock": true,
+      "category": "oats",
+      "rating": 4.7,
+      "review_count": 12100,
+      "eta_text": "5 mins",
+      "image_file": "zepto-oats-09.jpg"
+    },
+    {
+      "name": "Saffola Instant Rolled Oats",
+      "brand": "Saffola",
+      "pack_size": "1 kg",
+      "price": 156,
+      "in_stock": true,
+      "category": "oats",
+      "rating": 4.9,
+      "review_count": 10300,
+      "image_file": "zepto-oats-10.jpg"
+    },
+    {
+      "name": "Pro.Fitness High Protein Oats Dark Chocolate",
+      "brand": "Pro.Fitness",
+      "pack_size": "375 g",
+      "price": 244,
+      "in_stock": true,
+      "category": "oats",
+      "rating": 4.8,
+      "review_count": 398,
+      "eta_text": "13 mins",
+      "image_file": "zepto-oats-11.jpg"
+    },
+    {
+      "name": "Saffola Instant Rolled Oats",
+      "brand": "Saffola",
+      "pack_size": "400 g",
+      "price": 90,
+      "in_stock": true,
+      "category": "oats",
+      "rating": 4.7,
+      "review_count": 13400,
+      "image_file": "zepto-oats-12.jpg"
+    },
+    {
+      "name": "Yoga Bar High Protein Oats Dark Chocolate",
+      "brand": "Yoga",
+      "pack_size": "1 kg",
+      "price": 401,
+      "in_stock": true,
+      "category": "oats",
+      "rating": 4.7,
+      "review_count": 10100,
+      "image_file": "zepto-oats-13.jpg"
+    },
+    {
+      "name": "Yoga Bar High Protein Oats Fruits Nuts Seeds",
+      "brand": "Yoga",
+      "pack_size": "1 kg",
+      "price": 380,
+      "in_stock": true,
+      "category": "oats",
+      "rating": 4.4,
+      "review_count": 143,
+      "image_file": "zepto-oats-14.jpg"
+    },
+    {
+      "name": "Saffola High Protein Oats Chocolate",
+      "brand": "Saffola",
+      "pack_size": "400 g",
+      "price": 168,
+      "in_stock": true,
+      "category": "oats",
+      "rating": 4.5,
+      "review_count": 652,
+      "eta_text": "5 mins",
+      "image_file": "zepto-oats-15.jpg"
+    },
+    {
+      "name": "Saffola Masala Oats Classic Masala",
+      "brand": "Saffola",
+      "pack_size": "225 g",
+      "price": 105,
+      "in_stock": true,
+      "category": "oats",
+      "rating": 4.8,
+      "review_count": 10000,
+      "image_file": "zepto-oats-16.jpg"
+    },
+    {
+      "name": "Yoga Bar Rolled Oats Jar",
+      "brand": "Yoga",
+      "pack_size": "1 kg",
+      "price": 309,
+      "in_stock": true,
+      "category": "oats",
+      "rating": 4.5,
+      "review_count": 8300,
+      "image_file": "zepto-oats-17.jpg"
+    },
+    {
+      "name": "Sundrop Heart Instant Rolled Oats",
+      "brand": "Sundrop",
+      "pack_size": "1 kg",
+      "price": 145,
+      "in_stock": true,
+      "category": "oats",
+      "rating": 4.7,
+      "review_count": 5900,
+      "image_file": "zepto-oats-18.jpg"
+    },
+    {
+      "name": "Doctor's Choice High Protein Oats",
+      "brand": "Doctor's",
+      "pack_size": "750 g",
+      "price": 589,
+      "in_stock": true,
+      "category": "oats",
+      "rating": 4.5,
+      "review_count": 858,
+      "eta_text": "5 mins",
+      "image_file": "zepto-oats-19.jpg"
+    },
+    {
+      "name": "Bagrry's White Oats",
+      "brand": "Bagrry's",
+      "pack_size": "1 kg",
+      "price": 169,
+      "in_stock": true,
+      "category": "oats",
+      "rating": 4.7,
+      "review_count": 6000,
+      "image_file": "zepto-oats-20.jpg"
+    },
+    {
+      "name": "Pro.Fitness High Protein Oats Chocolate Almonds",
+      "brand": "Pro.Fitness",
+      "pack_size": "900 g",
+      "price": 519,
+      "in_stock": true,
+      "category": "oats",
+      "rating": 4.4,
+      "review_count": 452,
+      "eta_text": "5 mins",
+      "image_file": "zepto-oats-21.jpg"
+    },
+    {
+      "name": "Alpino High Protein Super Oats Chocolate",
+      "brand": "Alpino",
+      "pack_size": "400 g",
+      "price": 237,
+      "in_stock": true,
+      "category": "oats",
+      "rating": 4.6,
+      "review_count": 2600,
+      "eta_text": "5 mins",
+      "image_file": "zepto-oats-22.jpg"
+    },
+    {
+      "name": "Tata Soulfull Masala Oats Tomato Twist",
+      "brand": "Tata",
+      "pack_size": "500 g",
+      "price": 205,
+      "in_stock": true,
+      "category": "oats",
+      "rating": 4.5,
+      "review_count": 307,
+      "image_file": "zepto-oats-23.jpg"
+    },
+    {
+      "name": "Saffola Instant Rolled Oats Bonus Pack",
+      "brand": "Saffola",
+      "pack_size": "1 kg",
+      "price": 226,
+      "in_stock": true,
+      "category": "oats",
+      "rating": 4.7,
+      "review_count": 11800,
+      "image_file": "zepto-oats-24.jpg"
+    },
+    {
+      "name": "Doctor's Choice High Protein Oats",
+      "brand": "Doctor's",
+      "pack_size": "375 g",
+      "price": 348,
+      "in_stock": true,
+      "category": "oats",
+      "rating": 4.4,
+      "review_count": 472,
+      "eta_text": "5 mins",
+      "image_file": "zepto-oats-25.jpg"
+    }
+  ],
+  "categories": {
+    "oats": {
+      "label": "oats",
+      "label_hi": "ओट्स",
+      "label_en": "oats",
+      "words": [
+        "oats",
+        "oat",
+        "ots"
+      ]
+    }
+  }
+}

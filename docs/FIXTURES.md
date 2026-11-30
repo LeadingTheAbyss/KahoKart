@@ -43,5 +43,6 @@ Ratings and reviews are never carried over from mock onto observed offers: if yo
     "eta_text": "9 mins", "image_file": "a.png", "sku": "optional explicit catalog SKU", "note": "optional" } ] }
 ```
 
-Items that don't match a catalog SKU are reported, not imported. All fixture JSON, images and screenshots are
-git-ignored; they are third-party content and stay on this machine.
+Items that don't match a catalog SKU are reported, not imported. The recorded Zepto fixture JSON and images are committed so every clone shows the same data (each file carries its
+`observed_at` date and is labelled as observed data in the UI). Raw screenshots stay git-ignored. The images are
+third-party content recorded from a supervised browser session.

@@ -27,11 +27,9 @@ next-env.d.ts
 backend/data/storefront_snapshots/*/*
 !backend/data/storefront_snapshots/*/.gitkeep
 
-# person-observed fixtures, images and screenshots (third-party content, local only)
-backend/data/fixtures/*.json
-backend/data/fixtures/images/*
+# recorded fixtures (data + images) ARE committed so a fresh clone matches the original run;
+# only raw screenshots stay local
 backend/data/fixtures/screenshots/
-!backend/data/fixtures/images/.gitkeep
 
 # local TTS voice model + audio cache
 backend/data/voices/

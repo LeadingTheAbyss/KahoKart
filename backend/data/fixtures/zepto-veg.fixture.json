@@ -1,0 +1,628 @@
+{
+  "provider": "zepto",
+  "terms_acknowledged": true,
+  "observed_at": "2026-11-30T00:00:00+05:30",
+  "location_note": "zepto.com search results in the user's own browser (search: veg); page order, relevant items only",
+  "items": [
+    {
+      "name": "Potato",
+      "brand": "Potato",
+      "pack_size": "900 g - 1 kg",
+      "price": 25,
+      "in_stock": true,
+      "category": "vegetables",
+      "image_file": "zepto-veg-01.jpg"
+    },
+    {
+      "name": "Cauliflower",
+      "brand": "Cauliflower",
+      "pack_size": "1 pc (400 - 600 g)",
+      "price": 22,
+      "in_stock": true,
+      "category": "vegetables",
+      "image_file": "zepto-veg-02.jpg"
+    },
+    {
+      "name": "Coriander Leaves",
+      "brand": "Coriander",
+      "pack_size": "100 g",
+      "price": 11,
+      "in_stock": true,
+      "category": "vegetables",
+      "image_file": "zepto-veg-03.jpg"
+    },
+    {
+      "name": "Chilli Green",
+      "brand": "Chilli",
+      "pack_size": "100 g",
+      "price": 9,
+      "in_stock": true,
+      "category": "vegetables",
+      "image_file": "zepto-veg-04.jpg"
+    },
+    {
+      "name": "Bottle Gourd",
+      "brand": "Bottle",
+      "pack_size": "1 pc (400 - 600 g)",
+      "price": 36,
+      "in_stock": true,
+      "category": "vegetables",
+      "image_file": "zepto-veg-05.jpg"
+    },
+    {
+      "name": "Capsicum Green",
+      "brand": "Capsicum",
+      "pack_size": "250 - 350 g",
+      "price": 20,
+      "in_stock": true,
+      "category": "vegetables",
+      "image_file": "zepto-veg-06.jpg"
+    },
+    {
+      "name": "Brinjal Bharta",
+      "brand": "Brinjal",
+      "pack_size": "480 g - 600 g",
+      "price": 28,
+      "in_stock": true,
+      "category": "vegetables",
+      "image_file": "zepto-veg-07.jpg"
+    },
+    {
+      "name": "Cucumber Hybrid",
+      "brand": "Cucumber",
+      "pack_size": "500 g",
+      "price": 21,
+      "in_stock": true,
+      "category": "vegetables",
+      "image_file": "zepto-veg-08.jpg"
+    },
+    {
+      "name": "Spinach (Palak)",
+      "brand": "Spinach",
+      "pack_size": "250 g",
+      "price": 19,
+      "in_stock": true,
+      "category": "vegetables",
+      "image_file": "zepto-veg-09.jpg"
+    },
+    {
+      "name": "Colocasia (Arbi)",
+      "brand": "Colocasia",
+      "pack_size": "250 g",
+      "price": 13,
+      "in_stock": true,
+      "category": "vegetables",
+      "image_file": "zepto-veg-10.jpg"
+    },
+    {
+      "name": "Pointed Gourd (Parwal)",
+      "brand": "Pointed",
+      "pack_size": "250 g",
+      "price": 38,
+      "in_stock": true,
+      "category": "vegetables",
+      "image_file": "zepto-veg-11.jpg"
+    },
+    {
+      "name": "Cabbage",
+      "brand": "Cabbage",
+      "pack_size": "1 pc",
+      "price": 22,
+      "in_stock": true,
+      "category": "vegetables",
+      "eta_text": "5 mins",
+      "image_file": "zepto-veg-12.jpg"
+    },
+    {
+      "name": "Organically Grown Cauliflower",
+      "brand": "Cauliflower",
+      "pack_size": "1 pc (350 - 500 g)",
+      "price": 35,
+      "in_stock": true,
+      "category": "vegetables",
+      "eta_text": "5 mins",
+      "image_file": "zepto-veg-13.jpg"
+    },
+    {
+      "name": "Bitter Gourd",
+      "brand": "Bitter",
+      "pack_size": "250 - 350 g",
+      "price": 25,
+      "in_stock": true,
+      "category": "vegetables",
+      "image_file": "zepto-veg-14.jpg"
+    },
+    {
+      "name": "Brinjal Purple Long",
+      "brand": "Brinjal",
+      "pack_size": "250 g",
+      "price": 20,
+      "in_stock": true,
+      "category": "vegetables",
+      "image_file": "zepto-veg-15.jpg"
+    },
+    {
+      "name": "Tomato Hybrid",
+      "brand": "Tomato",
+      "pack_size": "500 g",
+      "price": 25,
+      "in_stock": true,
+      "category": "vegetables",
+      "eta_text": "5 mins",
+      "image_file": "zepto-veg-16.jpg"
+    },
+    {
+      "name": "Organically Grown Ginger",
+      "brand": "Ginger",
+      "pack_size": "100 g",
+      "price": 20,
+      "in_stock": true,
+      "category": "vegetables",
+      "eta_text": "5 mins",
+      "image_file": "zepto-veg-17.jpg"
+    },
+    {
+      "name": "Carrot Red (Gajar)",
+      "brand": "Carrot",
+      "pack_size": "500 g",
+      "price": 26,
+      "in_stock": true,
+      "category": "vegetables",
+      "image_file": "zepto-veg-18.jpg"
+    },
+    {
+      "name": "Banana Raw",
+      "brand": "Banana",
+      "pack_size": "500 - 600 g",
+      "price": 28,
+      "in_stock": true,
+      "category": "vegetables",
+      "image_file": "zepto-veg-19.jpg"
+    },
+    {
+      "name": "Gooseberry (Amla)",
+      "brand": "Gooseberry",
+      "pack_size": "250 g",
+      "price": 24,
+      "in_stock": true,
+      "category": "vegetables",
+      "image_file": "zepto-veg-20.jpg"
+    },
+    {
+      "name": "Dill Leaves (Soya Saag)",
+      "brand": "Dill",
+      "pack_size": "100 g",
+      "price": 8,
+      "in_stock": true,
+      "category": "vegetables",
+      "image_file": "zepto-veg-21.jpg"
+    },
+    {
+      "name": "Organically Grown Lady Finger",
+      "brand": "Lady",
+      "pack_size": "250 g",
+      "price": 32,
+      "in_stock": true,
+      "category": "vegetables",
+      "eta_text": "5 mins",
+      "image_file": "zepto-veg-22.jpg"
+    },
+    {
+      "name": "Mustard Leaves (Sarso Saag)",
+      "brand": "Mustard",
+      "pack_size": "250 g",
+      "price": 10,
+      "in_stock": true,
+      "category": "vegetables",
+      "image_file": "zepto-veg-23.jpg"
+    },
+    {
+      "name": "Brinjal Small / Nagpur",
+      "brand": "Brinjal",
+      "pack_size": "250 g",
+      "price": 30,
+      "in_stock": true,
+      "category": "vegetables",
+      "image_file": "zepto-veg-24.jpg"
+    },
+    {
+      "name": "Organically Grown Chilli Green",
+      "brand": "Chilli",
+      "pack_size": "100 g",
+      "price": 15,
+      "in_stock": true,
+      "category": "vegetables",
+      "image_file": "zepto-veg-25.jpg"
+    },
+    {
+      "name": "Radish White (Mooli)",
+      "brand": "Radish",
+      "pack_size": "250 g",
+      "price": 9,
+      "in_stock": true,
+      "category": "vegetables",
+      "image_file": "zepto-veg-26.jpg"
+    },
+    {
+      "name": "Organically Grown Tomato Hybrid",
+      "brand": "Tomato",
+      "pack_size": "500 g",
+      "price": 41,
+      "in_stock": true,
+      "category": "vegetables",
+      "eta_text": "5 mins",
+      "image_file": "zepto-veg-27.jpg"
+    },
+    {
+      "name": "Baby Cabbage",
+      "brand": "Cabbage",
+      "pack_size": "1 pc",
+      "price": 14,
+      "in_stock": true,
+      "category": "vegetables",
+      "eta_text": "5 mins",
+      "image_file": "zepto-veg-28.jpg"
+    },
+    {
+      "name": "Organically Grown Capsicum Green",
+      "brand": "Capsicum",
+      "pack_size": "250 g",
+      "price": 31,
+      "in_stock": true,
+      "category": "vegetables",
+      "eta_text": "5 mins",
+      "image_file": "zepto-veg-29.jpg"
+    },
+    {
+      "name": "Spring Onion",
+      "brand": "Spring",
+      "pack_size": "250 - 275 g",
+      "price": 15,
+      "in_stock": true,
+      "category": "vegetables",
+      "image_file": "zepto-veg-30.jpg"
+    },
+    {
+      "name": "Baby Bottle Gourd",
+      "brand": "Bottle",
+      "pack_size": "300 - 500 g",
+      "price": 43,
+      "in_stock": true,
+      "category": "vegetables",
+      "image_file": "zepto-veg-31.jpg"
+    },
+    {
+      "name": "Sweet Potato",
+      "brand": "Potato",
+      "pack_size": "500 g",
+      "price": 26,
+      "in_stock": true,
+      "category": "vegetables",
+      "eta_text": "5 mins",
+      "image_file": "zepto-veg-32.jpg"
+    },
+    {
+      "name": "Organically Grown Potato",
+      "brand": "Potato",
+      "pack_size": "500 g",
+      "price": 18,
+      "in_stock": true,
+      "category": "vegetables",
+      "eta_text": "5 mins",
+      "image_file": "zepto-veg-33.jpg"
+    },
+    {
+      "name": "Organically Grown Coccinia",
+      "brand": "Coccinia",
+      "pack_size": "250 g",
+      "price": 17,
+      "in_stock": true,
+      "category": "vegetables",
+      "image_file": "zepto-veg-34.jpg"
+    },
+    {
+      "name": "Cucumber English",
+      "brand": "Cucumber",
+      "pack_size": "500 - 600 g",
+      "price": 22,
+      "in_stock": true,
+      "category": "vegetables",
+      "image_file": "zepto-veg-35.jpg"
+    },
+    {
+      "name": "Organically Grown Sweet Potato",
+      "brand": "Potato",
+      "pack_size": "500 g",
+      "price": 36,
+      "in_stock": true,
+      "category": "vegetables",
+      "eta_text": "5 mins",
+      "image_file": "zepto-veg-36.jpg"
+    },
+    {
+      "name": "Broccoli",
+      "brand": "Broccoli",
+      "pack_size": "200 - 300 g",
+      "price": 47,
+      "in_stock": true,
+      "category": "vegetables",
+      "eta_text": "5 mins",
+      "image_file": "zepto-veg-37.jpg"
+    },
+    {
+      "name": "Organically Grown Onion",
+      "brand": "Onion",
+      "pack_size": "500 g",
+      "price": 51,
+      "in_stock": true,
+      "category": "vegetables",
+      "eta_text": "5 mins",
+      "image_file": "zepto-veg-38.jpg"
+    },
+    {
+      "name": "Fenugreek Leaves (Methi)",
+      "brand": "Fenugreek",
+      "pack_size": "250 g",
+      "price": 15,
+      "in_stock": true,
+      "category": "vegetables",
+      "image_file": "zepto-veg-39.jpg"
+    },
+    {
+      "name": "Sweet Corn Peeled",
+      "brand": "Corn",
+      "pack_size": "200 g",
+      "price": 32,
+      "in_stock": true,
+      "category": "vegetables",
+      "image_file": "zepto-veg-40.jpg"
+    },
+    {
+      "name": "Organic Carrot Red",
+      "brand": "Carrot",
+      "pack_size": "500 g",
+      "price": 46,
+      "in_stock": true,
+      "category": "vegetables",
+      "image_file": "zepto-veg-41.jpg"
+    },
+    {
+      "name": "Capsicum Mix Colour",
+      "brand": "Capsicum",
+      "pack_size": "2 pcs",
+      "price": 70,
+      "in_stock": true,
+      "category": "vegetables",
+      "image_file": "zepto-veg-42.jpg"
+    },
+    {
+      "name": "Organically Grown Coriander Leaves",
+      "brand": "Coriander",
+      "pack_size": "100 g",
+      "price": 20,
+      "in_stock": true,
+      "category": "vegetables",
+      "eta_text": "5 mins",
+      "image_file": "zepto-veg-43.jpg"
+    },
+    {
+      "name": "Organically Grown Colocasia (Arbi)",
+      "brand": "Colocasia",
+      "pack_size": "250 g",
+      "price": 20,
+      "in_stock": true,
+      "category": "vegetables",
+      "eta_text": "5 mins",
+      "image_file": "zepto-veg-44.jpg"
+    },
+    {
+      "name": "Bloom Spinach",
+      "brand": "Spinach",
+      "pack_size": "150 g",
+      "price": 18,
+      "in_stock": true,
+      "category": "vegetables",
+      "eta_text": "5 mins",
+      "image_file": "zepto-veg-45.jpg"
+    },
+    {
+      "name": "Organically Grown Tomato Local",
+      "brand": "Tomato",
+      "pack_size": "500 g",
+      "price": 29,
+      "in_stock": true,
+      "category": "vegetables",
+      "eta_text": "5 mins",
+      "image_file": "zepto-veg-46.jpg"
+    },
+    {
+      "name": "Bloom Coriander Leaves",
+      "brand": "Coriander",
+      "pack_size": "100 g",
+      "price": 24,
+      "in_stock": true,
+      "category": "vegetables",
+      "eta_text": "5 mins",
+      "image_file": "zepto-veg-47.jpg"
+    },
+    {
+      "name": "Organically Grown Cabbage",
+      "brand": "Cabbage",
+      "pack_size": "1 pc",
+      "price": 31,
+      "in_stock": true,
+      "category": "vegetables",
+      "eta_text": "5 mins",
+      "image_file": "zepto-veg-48.jpg"
+    },
+    {
+      "name": "Organically Grown Cucumber Indian",
+      "brand": "Cucumber",
+      "pack_size": "2 pcs",
+      "price": 25,
+      "in_stock": true,
+      "category": "vegetables",
+      "eta_text": "5 mins",
+      "image_file": "zepto-veg-49.jpg"
+    },
+    {
+      "name": "Bloom Tomato Local",
+      "brand": "Tomato",
+      "pack_size": "450 - 500 g",
+      "price": 34,
+      "in_stock": true,
+      "category": "vegetables",
+      "eta_text": "5 mins",
+      "image_file": "zepto-veg-50.jpg"
+    },
+    {
+      "name": "Organically Grown Garlic",
+      "brand": "Garlic",
+      "pack_size": "100 g",
+      "price": 39,
+      "in_stock": true,
+      "category": "vegetables",
+      "eta_text": "5 mins",
+      "image_file": "zepto-veg-51.jpg"
+    },
+    {
+      "name": "Green Peas (Matar)",
+      "brand": "Green",
+      "pack_size": "250 g",
+      "price": 37,
+      "in_stock": true,
+      "category": "vegetables",
+      "image_file": "zepto-veg-52.jpg"
+    },
+    {
+      "name": "Curry Leaves - Cleaned, without roots",
+      "brand": "Curry",
+      "pack_size": "50 - 60 g",
+      "price": 26,
+      "in_stock": true,
+      "category": "vegetables",
+      "image_file": "zepto-veg-53.jpg"
+    },
+    {
+      "name": "Organically Grown Sambar Onion",
+      "brand": "Sambar",
+      "pack_size": "200 g",
+      "price": 18,
+      "in_stock": true,
+      "category": "vegetables",
+      "eta_text": "5 mins",
+      "image_file": "zepto-veg-54.jpg"
+    },
+    {
+      "name": "Chickpeas Leaves (Chana Saag)",
+      "brand": "Chickpeas",
+      "pack_size": "250 g",
+      "price": 21,
+      "in_stock": true,
+      "category": "vegetables",
+      "image_file": "zepto-veg-55.jpg"
+    },
+    {
+      "name": "Bok Choy (Pak Choi)",
+      "brand": "Bok",
+      "pack_size": "150 g",
+      "price": 25,
+      "in_stock": true,
+      "category": "vegetables",
+      "image_file": "zepto-veg-56.jpg"
+    },
+    {
+      "name": "Organically Grown Lemon",
+      "brand": "Lemon",
+      "pack_size": "200 g",
+      "price": 36,
+      "in_stock": true,
+      "category": "vegetables",
+      "eta_text": "5 mins",
+      "image_file": "zepto-veg-57.jpg"
+    },
+    {
+      "name": "Bloom Beans French",
+      "brand": "Beans",
+      "pack_size": "250 g",
+      "price": 35,
+      "in_stock": true,
+      "category": "vegetables",
+      "eta_text": "5 mins",
+      "image_file": "zepto-veg-58.jpg"
+    },
+    {
+      "name": "Coconut Cut (Portion)",
+      "brand": "Coconut",
+      "pack_size": "100 g",
+      "price": 40,
+      "in_stock": true,
+      "category": "vegetables",
+      "image_file": "zepto-veg-59.jpg"
+    },
+    {
+      "name": "Bloom Chilli Green",
+      "brand": "Chilli",
+      "pack_size": "100 g",
+      "price": 15,
+      "in_stock": true,
+      "category": "vegetables",
+      "eta_text": "5 mins",
+      "image_file": "zepto-veg-60.jpg"
+    },
+    {
+      "name": "Pumpkin Portion",
+      "brand": "Pumpkin",
+      "pack_size": "500 g",
+      "price": 37,
+      "in_stock": true,
+      "category": "vegetables",
+      "image_file": "zepto-veg-61.jpg"
+    },
+    {
+      "name": "Colocasia Leaves (Arvi Patta)",
+      "brand": "Colocasia",
+      "pack_size": "5 pcs",
+      "price": 14,
+      "in_stock": true,
+      "category": "vegetables",
+      "image_file": "zepto-veg-62.jpg"
+    },
+    {
+      "name": "Bloom Capsicum Green",
+      "brand": "Capsicum",
+      "pack_size": "2 pc (300 - 350 g)",
+      "price": 29,
+      "in_stock": true,
+      "category": "vegetables",
+      "eta_text": "5 mins",
+      "image_file": "zepto-veg-63.jpg"
+    },
+    {
+      "name": "Bloom Tomato Hybrid",
+      "brand": "Tomato",
+      "pack_size": "450 - 500 g",
+      "price": 35,
+      "in_stock": true,
+      "category": "vegetables",
+      "eta_text": "5 mins",
+      "image_file": "zepto-veg-64.jpg"
+    }
+  ],
+  "categories": {
+    "vegetables": {
+      "label": "sabzi",
+      "label_hi": "सब्ज़ी",
+      "label_en": "vegetables",
+      "words": [
+        "sabzi",
+        "sabji",
+        "sabzee",
+        "sabziyan",
+        "vegetables",
+        "vegetable",
+        "veggies"
+      ]
+    }
+  }
+}

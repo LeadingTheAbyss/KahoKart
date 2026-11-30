@@ -1,6 +1,6 @@
 # BoloMangao
 
-Voice-first grocery ordering demo for elders in India (theme: Everyday access for all). Speak with **Wispr Flow** (primary) or the browser mic (backup, Chrome or Edge). The elder talks; the agent searches, compares and builds the cart; the elder taps **Place Order** themselves. The agent never pays. Product data is mock, ONDC sample or locally recorded fixtures (git-ignored); checkout never takes real payment.
+Voice-first grocery ordering demo for elders in India (theme: Everyday access for all). Speak with **Wispr Flow** (primary) or the browser mic (backup, Chrome or Edge). The elder talks; the agent searches, compares and builds the cart; the elder taps **Place Order** themselves. The agent never pays. Product data is mock, ONDC sample or locally recorded Zepto fixtures (`backend/data/fixtures`); checkout never takes real payment.
 
 ## Requirements
 
@@ -108,5 +108,5 @@ Setup is step 3 of the local run above (Docker does it at build time). English r
 ## Known limitations
 
 - Replies are fixed templates filled with real data; the LLM only parses what was said and never writes prices or product names.
-- Mock and ONDC sample offers are synthetic. Zepto items are recorded fixtures from a supervised browser session (git-ignored), so a fresh clone shows mock data.
+- Mock and ONDC sample offers are synthetic. Zepto items (names, prices, ratings, images) are recorded fixtures from a supervised browser session, committed under `backend/data/fixtures` and labelled with their observation date; only Zepto is shown while they exist.
 - Barge-in and Piper voice quality depend on the microphone, speakers and browser; use Chrome or Edge (Brave blocks Web Speech).

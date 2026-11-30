@@ -1,0 +1,462 @@
+{
+  "provider": "zepto",
+  "terms_acknowledged": true,
+  "observed_at": "2026-11-30T00:00:00+05:30",
+  "location_note": "zepto.com search results in the user's own browser (search: masala); page order, relevant items only",
+  "items": [
+    {
+      "name": "ZOFF Foods Piri Piri Mix",
+      "brand": "ZOFF",
+      "pack_size": "70 g",
+      "price": 63,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 4.4,
+      "review_count": 1200,
+      "image_file": "zepto-masala-01.jpg"
+    },
+    {
+      "name": "Goldiee Sabji Masala Box",
+      "brand": "Goldiee",
+      "pack_size": "100 g",
+      "price": 58,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 4.7,
+      "review_count": 1300,
+      "image_file": "zepto-masala-02.jpg"
+    },
+    {
+      "name": "Orika Peri Peri Seasoning",
+      "brand": "Orika",
+      "pack_size": "65 g",
+      "price": 72,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 4.7,
+      "review_count": 164,
+      "image_file": "zepto-masala-03.jpg"
+    },
+    {
+      "name": "Catch Super Garam Masala",
+      "brand": "Catch",
+      "pack_size": "100 g",
+      "price": 41,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 4.7,
+      "review_count": 27800,
+      "image_file": "zepto-masala-04.jpg"
+    },
+    {
+      "name": "Orika Peri Peri Seasoning",
+      "brand": "Orika",
+      "pack_size": "75 g",
+      "price": 95,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 4.9,
+      "review_count": 1100,
+      "image_file": "zepto-masala-05.jpg"
+    },
+    {
+      "name": "Catch Sabzi Masala",
+      "brand": "Catch",
+      "pack_size": "100 g",
+      "price": 53,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 4.7,
+      "review_count": 10600,
+      "image_file": "zepto-masala-06.jpg"
+    },
+    {
+      "name": "Goldiee Coriander Dhania Powder Pouch",
+      "brand": "Goldiee",
+      "pack_size": "200 g",
+      "price": 63,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 4.7,
+      "review_count": 2400,
+      "image_file": "zepto-masala-07.jpg"
+    },
+    {
+      "name": "Catch Super Garam Masala",
+      "brand": "Catch",
+      "pack_size": "200 g",
+      "price": 68,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 4.7,
+      "review_count": 11000,
+      "image_file": "zepto-masala-08.jpg"
+    },
+    {
+      "name": "Orika Kitchen King",
+      "brand": "Orika",
+      "pack_size": "100 g",
+      "price": 67,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 4.7,
+      "review_count": 1300,
+      "image_file": "zepto-masala-09.jpg"
+    },
+    {
+      "name": "Orika African Peri Peri Seasoning",
+      "brand": "Orika",
+      "pack_size": "85 g",
+      "price": 84,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 4.6,
+      "review_count": 1600,
+      "image_file": "zepto-masala-10.jpg"
+    },
+    {
+      "name": "Everest Meat Masala",
+      "brand": "Everest",
+      "pack_size": "50 g",
+      "price": 54,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 4.9,
+      "review_count": 1500,
+      "image_file": "zepto-masala-11.jpg"
+    },
+    {
+      "name": "ZOFF Foods Garam Masala Powder",
+      "brand": "ZOFF",
+      "pack_size": "100 g",
+      "price": 83,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 4.7,
+      "review_count": 2000,
+      "image_file": "zepto-masala-12.jpg"
+    },
+    {
+      "name": "Badshah Kitchen King Masala",
+      "brand": "Badshah",
+      "pack_size": "100 g",
+      "price": 76,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 4.7,
+      "review_count": 3200,
+      "image_file": "zepto-masala-13.jpg"
+    },
+    {
+      "name": "Khetika Chicken Masala",
+      "brand": "Khetika",
+      "pack_size": "100 g",
+      "price": 65,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 4.8,
+      "review_count": 1000,
+      "image_file": "zepto-masala-14.jpg"
+    },
+    {
+      "name": "Eastern Coriander Powder",
+      "brand": "Eastern",
+      "pack_size": "100 g",
+      "price": 34,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 4.7,
+      "review_count": 5600,
+      "image_file": "zepto-masala-15.jpg"
+    },
+    {
+      "name": "Chukde Super Garam Masala Sabut Whole Spice Mix",
+      "brand": "Chukde",
+      "pack_size": "100 g",
+      "price": 168,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 4.3,
+      "review_count": 436,
+      "image_file": "zepto-masala-16.jpg"
+    },
+    {
+      "name": "Orika Magic Masala",
+      "brand": "Orika",
+      "pack_size": "6 g",
+      "price": 49,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 4.7,
+      "review_count": 8700,
+      "image_file": "zepto-masala-17.jpg"
+    },
+    {
+      "name": "Tata Sampann Spices Punjabi Chhole Masala",
+      "brand": "Tata",
+      "pack_size": "100 g",
+      "price": 70,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 4.7,
+      "review_count": 2500,
+      "image_file": "zepto-masala-18.jpg"
+    },
+    {
+      "name": "Goldiee Garam Masala Box",
+      "brand": "Goldiee",
+      "pack_size": "100 g",
+      "price": 82,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 4.9,
+      "review_count": 457,
+      "image_file": "zepto-masala-19.jpg"
+    },
+    {
+      "name": "Chings Secret Schezwan Fried Rice Masala",
+      "brand": "Chings",
+      "pack_size": "20 g",
+      "price": 50,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 4.7,
+      "review_count": 13600,
+      "image_file": "zepto-masala-20.jpg"
+    },
+    {
+      "name": "Goldiee Biryani Pulav Masala",
+      "brand": "Goldiee",
+      "pack_size": "50 g",
+      "price": 47,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 4.9,
+      "review_count": 290,
+      "image_file": "zepto-masala-21.jpg"
+    },
+    {
+      "name": "Everest Chhole Masala",
+      "brand": "Everest",
+      "pack_size": "50 g",
+      "price": 51,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 4.7,
+      "review_count": 7600,
+      "image_file": "zepto-masala-22.jpg"
+    },
+    {
+      "name": "Khetika Classic Garam Masala",
+      "brand": "Khetika",
+      "pack_size": "100 g",
+      "price": 65,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 4.5,
+      "review_count": 1200,
+      "image_file": "zepto-masala-23.jpg"
+    },
+    {
+      "name": "ZOFF Marinde Mix Chicken Chettinad",
+      "brand": "ZOFF",
+      "pack_size": "20 g",
+      "price": 26,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 4.4,
+      "review_count": 788,
+      "image_file": "zepto-masala-24.jpg"
+    },
+    {
+      "name": "Ashok Sabji Masala",
+      "brand": "Ashok",
+      "pack_size": "100 g",
+      "price": 74,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 4.9,
+      "review_count": 208,
+      "image_file": "zepto-masala-25.jpg"
+    },
+    {
+      "name": "Chukde Whole Garam Masala Mix Whole Spice Blend",
+      "brand": "Chukde",
+      "pack_size": "100 g",
+      "price": 168,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 4.6,
+      "review_count": 2100,
+      "image_file": "zepto-masala-26.jpg"
+    },
+    {
+      "name": "Everest Turmeric Powder",
+      "brand": "Everest",
+      "pack_size": "100 g",
+      "price": 46,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 4.9,
+      "review_count": 23600,
+      "image_file": "zepto-masala-27.jpg"
+    },
+    {
+      "name": "Tata Sampann Spices Meat Masala",
+      "brand": "Tata",
+      "pack_size": "100 g",
+      "price": 89,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 4.9,
+      "review_count": 2600,
+      "image_file": "zepto-masala-28.jpg"
+    },
+    {
+      "name": "Everest Garam Masala",
+      "brand": "Everest",
+      "pack_size": "100 g",
+      "price": 105,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 4.9,
+      "review_count": 9600,
+      "image_file": "zepto-masala-29.jpg"
+    },
+    {
+      "name": "Badshah Mutton Masala",
+      "brand": "Badshah",
+      "pack_size": "100 g",
+      "price": 85,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 4.7,
+      "review_count": 1200,
+      "image_file": "zepto-masala-30.jpg"
+    },
+    {
+      "name": "Rajesh Spl Mishran Masala Box",
+      "brand": "Rajesh",
+      "pack_size": "50 g",
+      "price": 39,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 3.8,
+      "review_count": 30,
+      "image_file": "zepto-masala-31.jpg"
+    },
+    {
+      "name": "Badshah Sambhar Masala",
+      "brand": "Badshah",
+      "pack_size": "100 g",
+      "price": 58,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 4.9,
+      "review_count": 2600,
+      "image_file": "zepto-masala-32.jpg"
+    },
+    {
+      "name": "Badshah Chicken Masala",
+      "brand": "Badshah",
+      "pack_size": "100 g",
+      "price": 78,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 4.8,
+      "review_count": 2000,
+      "image_file": "zepto-masala-33.jpg"
+    },
+    {
+      "name": "Aashirvaad Red Chilli Powder",
+      "brand": "Aashirvaad",
+      "pack_size": "100 g",
+      "price": 51,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 4.9,
+      "review_count": 31800,
+      "image_file": "zepto-masala-34.jpg"
+    },
+    {
+      "name": "Eastern Biryani Masala",
+      "brand": "Eastern",
+      "pack_size": "50 g",
+      "price": 44,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 4.4,
+      "review_count": 31,
+      "image_file": "zepto-masala-35.jpg"
+    },
+    {
+      "name": "Badshah Paneer Masala",
+      "brand": "Badshah",
+      "pack_size": "100 g",
+      "price": 83,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 4.6,
+      "review_count": 908,
+      "image_file": "zepto-masala-36.jpg"
+    },
+    {
+      "name": "Ashok Kachori Masala",
+      "brand": "Ashok",
+      "pack_size": "100 g",
+      "price": 65,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 4.9,
+      "review_count": 280,
+      "image_file": "zepto-masala-37.jpg"
+    },
+    {
+      "name": "Eastern Restaurant Style Chicken Kabab Masala",
+      "brand": "Eastern",
+      "pack_size": "100 g",
+      "price": 51,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 4.7,
+      "review_count": 4200,
+      "image_file": "zepto-masala-38.jpg"
+    },
+    {
+      "name": "Everest Chhole Masala",
+      "brand": "Everest",
+      "pack_size": "100 g",
+      "price": 82,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 4.9,
+      "review_count": 3700,
+      "image_file": "zepto-masala-39.jpg"
+    },
+    {
+      "name": "Tata Sampann Chilli Powder Lal Mirchi Powder",
+      "brand": "Tata",
+      "pack_size": "100 g",
+      "price": 63,
+      "in_stock": true,
+      "category": "masala",
+      "rating": 4.9,
+      "review_count": 14400,
+      "image_file": "zepto-masala-40.jpg"
+    }
+  ],
+  "categories": {
+    "masala": {
+      "label": "masala",
+      "label_hi": "मसाला",
+      "label_en": "masala",
+      "words": [
+        "masala",
+        "masale",
+        "masalas",
+        "spices",
+        "spice"
+      ]
+    }
+  }
+}

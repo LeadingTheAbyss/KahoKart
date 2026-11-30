@@ -1,0 +1,434 @@
+{
+  "provider": "zepto",
+  "terms_acknowledged": true,
+  "observed_at": "2026-11-30T00:00:00+05:30",
+  "location_note": "zepto.com search results in the user's own browser (search: fruit); page order, relevant items only",
+  "items": [
+    {
+      "name": "Banana Robusta",
+      "brand": "Banana",
+      "pack_size": "3 pcs",
+      "price": 43,
+      "in_stock": true,
+      "category": "fruits",
+      "image_file": "zepto-fruit-01.jpg"
+    },
+    {
+      "name": "Baby Apple Shimla",
+      "brand": "Apple",
+      "pack_size": "500 g",
+      "price": 96,
+      "in_stock": true,
+      "category": "fruits",
+      "image_file": "zepto-fruit-02.jpg"
+    },
+    {
+      "name": "Water Chestnut (Singhara)",
+      "brand": "Water",
+      "pack_size": "250 g",
+      "price": 10,
+      "in_stock": true,
+      "category": "fruits",
+      "image_file": "zepto-fruit-03.jpg"
+    },
+    {
+      "name": "Orange Nagpur",
+      "brand": "Orange",
+      "pack_size": "500 g (4 - 5 pcs)",
+      "price": 53,
+      "in_stock": true,
+      "category": "fruits",
+      "image_file": "zepto-fruit-04.jpg"
+    },
+    {
+      "name": "Apple Kashmir",
+      "brand": "Apple",
+      "pack_size": "2 pcs (250 - 300 g)",
+      "price": 63,
+      "in_stock": true,
+      "category": "fruits",
+      "image_file": "zepto-fruit-05.jpg"
+    },
+    {
+      "name": "Guava Indian",
+      "brand": "Guava",
+      "pack_size": "500 g",
+      "price": 51,
+      "in_stock": true,
+      "category": "fruits",
+      "eta_text": "5 mins",
+      "image_file": "zepto-fruit-06.jpg"
+    },
+    {
+      "name": "Pomegranate Peeled",
+      "brand": "Pomegranate",
+      "pack_size": "100 g",
+      "price": 65,
+      "in_stock": true,
+      "category": "fruits",
+      "image_file": "zepto-fruit-07.jpg"
+    },
+    {
+      "name": "Papaya",
+      "brand": "Papaya",
+      "pack_size": "1 pc (700 - 900 g)",
+      "price": 71,
+      "in_stock": true,
+      "category": "fruits",
+      "image_file": "zepto-fruit-08.jpg"
+    },
+    {
+      "name": "Guava Thai Pink",
+      "brand": "Guava",
+      "pack_size": "2 pcs (400 - 500 g)",
+      "price": 60,
+      "in_stock": true,
+      "category": "fruits",
+      "eta_text": "5 mins",
+      "image_file": "zepto-fruit-09.jpg"
+    },
+    {
+      "name": "Banana Robusta Baby",
+      "brand": "Banana",
+      "pack_size": "4 pcs",
+      "price": 45,
+      "in_stock": true,
+      "category": "fruits",
+      "image_file": "zepto-fruit-10.jpg"
+    },
+    {
+      "name": "Plum Imported",
+      "brand": "Plum",
+      "pack_size": "250 g",
+      "price": 65,
+      "in_stock": true,
+      "category": "fruits",
+      "eta_text": "5 mins",
+      "image_file": "zepto-fruit-11.jpg"
+    },
+    {
+      "name": "Pomegranate Economy",
+      "brand": "Pomegranate",
+      "pack_size": "500 g (4 - 6 pcs)",
+      "price": 104,
+      "in_stock": true,
+      "category": "fruits",
+      "image_file": "zepto-fruit-12.jpg"
+    },
+    {
+      "name": "Guava Thai",
+      "brand": "Guava",
+      "pack_size": "2 pcs (400 - 500 g)",
+      "price": 63,
+      "in_stock": true,
+      "category": "fruits",
+      "eta_text": "5 mins",
+      "image_file": "zepto-fruit-13.jpg"
+    },
+    {
+      "name": "Dragon Fruit Imported",
+      "brand": "Dragon",
+      "pack_size": "1 pc",
+      "price": 125,
+      "in_stock": true,
+      "category": "fruits",
+      "eta_text": "5 mins",
+      "image_file": "zepto-fruit-14.jpg"
+    },
+    {
+      "name": "Mosambi Regular",
+      "brand": "Mosambi",
+      "pack_size": "1 kg",
+      "price": 67,
+      "in_stock": true,
+      "category": "fruits",
+      "image_file": "zepto-fruit-15.jpg"
+    },
+    {
+      "name": "Snacky Avocado Regular",
+      "brand": "Avocado",
+      "pack_size": "1 pc (120 - 150 g)",
+      "price": 78,
+      "in_stock": true,
+      "category": "fruits",
+      "image_file": "zepto-fruit-16.jpg"
+    },
+    {
+      "name": "Grapes Red Globe Imported",
+      "brand": "Grapes",
+      "pack_size": "250 g",
+      "price": 92,
+      "in_stock": true,
+      "category": "fruits",
+      "eta_text": "5 mins",
+      "image_file": "zepto-fruit-17.jpg"
+    },
+    {
+      "name": "Orange Imported",
+      "brand": "Orange",
+      "pack_size": "2 pcs",
+      "price": 64,
+      "in_stock": true,
+      "category": "fruits",
+      "image_file": "zepto-fruit-18.jpg"
+    },
+    {
+      "name": "Pomegranate Premium",
+      "brand": "Pomegranate",
+      "pack_size": "2 pcs (350 - 400 g)",
+      "price": 109,
+      "in_stock": true,
+      "category": "fruits",
+      "image_file": "zepto-fruit-19.jpg"
+    },
+    {
+      "name": "Pineapple Slices",
+      "brand": "Pineapple",
+      "pack_size": "200 g",
+      "price": 95,
+      "in_stock": true,
+      "category": "fruits",
+      "image_file": "zepto-fruit-20.jpg"
+    },
+    {
+      "name": "Apple Shimla",
+      "brand": "Apple",
+      "pack_size": "4 pcs (500 - 600 g)",
+      "price": 145,
+      "in_stock": true,
+      "category": "fruits",
+      "image_file": "zepto-fruit-21.jpg"
+    },
+    {
+      "name": "Pear Imported Premium",
+      "brand": "Pear",
+      "pack_size": "1 pc",
+      "price": 51,
+      "in_stock": true,
+      "category": "fruits",
+      "image_file": "zepto-fruit-22.jpg"
+    },
+    {
+      "name": "Custard Apple Semi Ripe",
+      "brand": "Custard",
+      "pack_size": "2 pcs (360 - 450 g)",
+      "price": 71,
+      "in_stock": true,
+      "category": "fruits",
+      "image_file": "zepto-fruit-23.jpg"
+    },
+    {
+      "name": "Sapota (Chikoo)",
+      "brand": "Sapota",
+      "pack_size": "400 - 500 g",
+      "price": 70,
+      "in_stock": true,
+      "category": "fruits",
+      "image_file": "zepto-fruit-24.jpg"
+    },
+    {
+      "name": "Baby Orange (Mandarin)",
+      "brand": "Orange",
+      "pack_size": "3 pcs",
+      "price": 95,
+      "in_stock": true,
+      "category": "fruits",
+      "image_file": "zepto-fruit-25.jpg"
+    },
+    {
+      "name": "Grapes Green Imported (Shine Muscat)",
+      "brand": "Grapes",
+      "pack_size": "250 g",
+      "price": 131,
+      "in_stock": true,
+      "category": "fruits",
+      "eta_text": "5 mins",
+      "image_file": "zepto-fruit-26.jpg"
+    },
+    {
+      "name": "Blueberry Imported",
+      "brand": "Blueberry",
+      "pack_size": "120 - 130 g",
+      "price": 256,
+      "in_stock": true,
+      "category": "fruits",
+      "image_file": "zepto-fruit-27.jpg"
+    },
+    {
+      "name": "Bloom Orange Nagpur",
+      "brand": "Orange",
+      "pack_size": "2 pcs",
+      "price": 46,
+      "in_stock": true,
+      "category": "fruits",
+      "eta_text": "5 mins",
+      "image_file": "zepto-fruit-28.jpg"
+    },
+    {
+      "name": "Pear Beauty Premium",
+      "brand": "Pear",
+      "pack_size": "1 pc",
+      "price": 68,
+      "in_stock": true,
+      "category": "fruits",
+      "image_file": "zepto-fruit-29.jpg"
+    },
+    {
+      "name": "Watermelon Kiran",
+      "brand": "Watermelon",
+      "pack_size": "1 pc",
+      "price": 85,
+      "in_stock": true,
+      "category": "fruits",
+      "image_file": "zepto-fruit-30.jpg"
+    },
+    {
+      "name": "Apple Kinnaur",
+      "brand": "Apple",
+      "pack_size": "4 pcs (500 - 600 g)",
+      "price": 138,
+      "in_stock": true,
+      "category": "fruits",
+      "image_file": "zepto-fruit-31.jpg"
+    },
+    {
+      "name": "Organically Grown Pomegranate",
+      "brand": "Pomegranate",
+      "pack_size": "1 pc",
+      "price": 63,
+      "in_stock": true,
+      "category": "fruits",
+      "eta_text": "5 mins",
+      "image_file": "zepto-fruit-32.jpg"
+    },
+    {
+      "name": "Coconut (Pooja) - With Husk",
+      "brand": "Coconut",
+      "pack_size": "1 pc",
+      "price": 39,
+      "in_stock": true,
+      "category": "fruits",
+      "image_file": "zepto-fruit-33.jpg"
+    },
+    {
+      "name": "Papaya Raw",
+      "brand": "Papaya",
+      "pack_size": "1 pc",
+      "price": 36,
+      "in_stock": true,
+      "category": "fruits",
+      "eta_text": "5 mins",
+      "image_file": "zepto-fruit-34.jpg"
+    },
+    {
+      "name": "Organically Grown Coconut",
+      "brand": "Coconut",
+      "pack_size": "1 pc",
+      "price": 53,
+      "in_stock": true,
+      "category": "fruits",
+      "eta_text": "5 mins",
+      "image_file": "zepto-fruit-35.jpg"
+    },
+    {
+      "name": "Pomegranate Regular",
+      "brand": "Pomegranate",
+      "pack_size": "1 - 1.05 kg",
+      "price": 260,
+      "in_stock": true,
+      "category": "fruits",
+      "image_file": "zepto-fruit-36.jpg"
+    },
+    {
+      "name": "Bloom Baby Orange (Mandarin)",
+      "brand": "Orange",
+      "pack_size": "3 pcs",
+      "price": 95,
+      "in_stock": true,
+      "category": "fruits",
+      "eta_text": "5 mins",
+      "image_file": "zepto-fruit-37.jpg"
+    },
+    {
+      "name": "Grapes Black Seedless",
+      "brand": "Grapes",
+      "pack_size": "240 - 260 g",
+      "price": 146,
+      "in_stock": true,
+      "category": "fruits",
+      "image_file": "zepto-fruit-38.jpg"
+    },
+    {
+      "name": "Bloom Apple Royal Gala Imported",
+      "brand": "Apple",
+      "pack_size": "2 pcs",
+      "price": 121,
+      "in_stock": true,
+      "category": "fruits",
+      "eta_text": "5 mins",
+      "image_file": "zepto-fruit-39.jpg"
+    },
+    {
+      "name": "Bloom Grapes Green Imported (China)",
+      "brand": "Grapes",
+      "pack_size": "250 g",
+      "price": 139,
+      "in_stock": true,
+      "category": "fruits",
+      "eta_text": "5 mins",
+      "image_file": "zepto-fruit-40.jpg"
+    },
+    {
+      "name": "Bloom Coconut",
+      "brand": "Coconut",
+      "pack_size": "1 pc (500 - 550 g)",
+      "price": 56,
+      "in_stock": true,
+      "category": "fruits",
+      "eta_text": "5 mins",
+      "image_file": "zepto-fruit-41.jpg"
+    },
+    {
+      "name": "Organically Grown Sun Melon",
+      "brand": "Sun",
+      "pack_size": "1 pc",
+      "price": 75,
+      "in_stock": true,
+      "category": "fruits",
+      "image_file": "zepto-fruit-42.jpg"
+    },
+    {
+      "name": "Mango Raw (Achar)",
+      "brand": "Mango",
+      "pack_size": "500 - 550 g",
+      "price": 76,
+      "in_stock": true,
+      "category": "fruits",
+      "image_file": "zepto-fruit-43.jpg"
+    },
+    {
+      "name": "Bloom Kiwi Green",
+      "brand": "Kiwi",
+      "pack_size": "2 pcs",
+      "price": 78,
+      "in_stock": true,
+      "category": "fruits",
+      "eta_text": "5 mins",
+      "image_file": "zepto-fruit-44.jpg"
+    }
+  ],
+  "categories": {
+    "fruits": {
+      "label": "phal",
+      "label_hi": "फल",
+      "label_en": "fruits",
+      "words": [
+        "phal",
+        "phalon",
+        "fruit",
+        "fruits",
+        "fal"
+      ]
+    }
+  }
+}
