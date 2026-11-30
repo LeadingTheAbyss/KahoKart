@@ -104,3 +104,9 @@ Radix Colors (contrast-guaranteed palette), GOV.UK-style focus and large targets
 
 Hindi and Hinglish replies are spoken by a local, open-source Piper voice (`hi_IN-rohan-medium`, CPU only, no key).
 Setup is step 3 of the local run above (Docker does it at build time). English replies use the browser's en-IN voice.
+
+## Known limitations
+
+- Replies are fixed templates filled with real data; the LLM only parses what was said and never writes prices or product names.
+- Mock and ONDC sample offers are synthetic. Zepto items are recorded fixtures from a supervised browser session (git-ignored), so a fresh clone shows mock data.
+- Barge-in and Piper voice quality depend on the microphone, speakers and browser; use Chrome or Edge (Brave blocks Web Speech).
