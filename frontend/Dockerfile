@@ -8,4 +8,4 @@ ARG NEXT_PUBLIC_API=http://localhost:8000
 ENV NEXT_PUBLIC_API=$NEXT_PUBLIC_API
 RUN npm run build
 EXPOSE 3000
-CMD ["npm", "run", "start", "--", "-H", "0.0.0.0", "-p", "3000"]
+CMD ["sh", "-c", "npm run start -- -H 0.0.0.0 -p ${PORT:-3000}"]

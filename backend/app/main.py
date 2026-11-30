@@ -24,8 +24,11 @@ from .storefront.findings import FINDINGS  # noqa: E402
 from .templates import forms_for  # noqa: E402
 
 app = FastAPI(title="KahoKart")
+# Extra browser origins allowed to call the API (comma separated), e.g. the deployed frontend URL.
+CORS_ORIGINS = [o.strip().rstrip("/") for o in os.environ.get("CORS_ORIGINS", "").split(",") if o.strip()]
 app.add_middleware(
     CORSMiddleware,
+    allow_origins=CORS_ORIGINS,
     allow_origin_regex=r"https?://(localhost|127\.0\.0\.1|\[::1\])(:\d+)?",
     allow_methods=["*"],
     allow_headers=["*"],
