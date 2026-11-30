@@ -42,6 +42,19 @@ def _rule_matches(rule: str, path: str) -> bool:
     return re.match(pattern + ("$" if rule.endswith("$") else ""), path) is not None
 
 
+def _entry_for(rp: urllib.robotparser.RobotFileParser):
+    """The robots.txt group for our product token, else the '*' group (independent of stdlib matching quirks)."""
+    token = UA.split("/")[0].lower()
+    groups = [([a.lower() for a in e.useragents], e) for e in rp.entries]
+    for agents, e in groups:
+        if any(a != "*" and a in token for a in agents):
+            return e
+    for agents, e in groups:
+        if "*" in agents:
+            return e
+    return rp.default_entry
+
+
 def can_fetch(rp: urllib.robotparser.RobotFileParser | None, url: str) -> bool:
     """RFC 9309 decision: the most specific (longest) matching rule wins and Allow wins a tie.
 
@@ -52,7 +65,7 @@ def can_fetch(rp: urllib.robotparser.RobotFileParser | None, url: str) -> bool:
         return False
     if rp.allow_all:
         return True
-    entry = next((e for e in rp.entries if e.applies_to(UA)), rp.default_entry)
+    entry = _entry_for(rp)
     if entry is None:
         return True
     parsed = urlparse(url)
